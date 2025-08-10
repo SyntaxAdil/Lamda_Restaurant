@@ -1,0 +1,11 @@
+[Lato]   
+font-family: 'Lato', sans-serif;
+
+[GentiumBookBasic]   
+font-family: 'Gentium Book Basic', serif;
+
+[YesevaOne]   
+font-family: 'Yeseva One', cursive;
+
+[Open Sans]   
+font-family: 'Open Sans', sans-serif;
